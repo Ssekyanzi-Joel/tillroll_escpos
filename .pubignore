@@ -1,0 +1,12 @@
+.github/
+.dart_tool/
+example/.dart_tool/
+example/build/
+example/.flutter-plugins*
+example/pubspec.lock
+pubspec.lock
+build/
+coverage/
+.gitignore
+.DS_Store
+.env*

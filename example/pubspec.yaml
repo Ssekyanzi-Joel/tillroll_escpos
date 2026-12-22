@@ -1,0 +1,14 @@
+name: tillroll_example
+description: Preview and send a sample receipt from Flutter.
+publish_to: none
+environment:
+  sdk: ^3.6.0
+dependencies:
+  flutter:
+    sdk: flutter
+  tillroll_escpos:
+    path: ../
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  lints: ^5.1.1
